@@ -319,3 +319,28 @@ form .form-success {
 .profile-image:hover {
     transform: scale(1.05);
 }
+
+/* Skills: two tag columns on phones so long lists stay compact */
+@media only screen and (max-width: 480px) {
+    .skills-category {
+        padding: 1.25rem 1rem;
+    }
+
+    .skills-tag-cloud {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 0.6rem;
+    }
+
+    .skill-tag {
+        padding: 0.5rem 0.6rem;
+        font-size: 0.78rem;
+        line-height: 1.3;
+    }
+}
+
+/* Skills cards line up with the other sections on phones */
+@media only screen and (max-width: 768px) {
+    .skills-content {
+        padding: 0;
+    }
+}

@@ -11,18 +11,26 @@
 
       <!-- Master’s -->
       <div class="education-card">
-        <div class="education-year">2024 - Current</div>
+        <div class="education-year">2024 - 2026</div>
         <div class="education-content">
-          <div class="education-degree">Master’s of Data Science</div>
+          <div class="education-degree">Master of Science in Data Science</div>
           <div class="education-school">The University of Texas at Austin</div>
           <p class="education-description">
-            Pursuing advanced studies in machine learning algorithms, deep learning, natural language processing, and big data analytics.
+            Graduated in August 2026. A rigorous program offered jointly by the Departments of Statistics &amp; Data Science and Computer Science, combining statistical modelling with machine learning and scalable computing.
           </p>
           <div class="education-highlights">
             <span class="education-highlight">Machine Learning</span>
             <span class="education-highlight">Statistical Modeling</span>
             <span class="education-highlight">Predictive Analytics</span>
             <span class="education-highlight">Optimization</span>
+          </div>
+          <div class="education-actions">
+            <button type="button" class="edu-btn edu-btn-primary" data-edu-modal="eduDegreeModal">
+              <i class="fas fa-graduation-cap"></i> View Degree
+            </button>
+            <button type="button" class="edu-btn edu-btn-secondary" data-edu-modal="eduCoursesModal">
+              <i class="fas fa-book-open"></i> Course Details
+            </button>
           </div>
         </div>
       </div>
@@ -42,6 +50,14 @@
             <span class="education-highlight">Software Systems</span>
             <span class="education-highlight">Intelligent Systems</span>
           </div>
+          <div class="education-actions">
+            <button type="button" class="edu-btn edu-btn-primary" data-edu-modal="eduDegreeModalIMSc">
+              <i class="fas fa-graduation-cap"></i> View Degree
+            </button>
+            <button type="button" class="edu-btn edu-btn-secondary" data-edu-modal="eduCoursesModalIMSc">
+              <i class="fas fa-book-open"></i> Course Details
+            </button>
+          </div>
         </div>
       </div>
 
@@ -60,9 +76,327 @@
             <span class="education-highlight">Computer Networks</span>
             <span class="education-highlight">Control Systems</span>
           </div>
+          <div class="education-actions">
+            <button type="button" class="edu-btn edu-btn-primary" data-edu-modal="eduDegreeModalBSc">
+              <i class="fas fa-graduation-cap"></i> View Degree
+            </button>
+            <button type="button" class="edu-btn edu-btn-secondary" data-edu-modal="eduCoursesModalBSc">
+              <i class="fas fa-book-open"></i> Course Details
+            </button>
+          </div>
         </div>
       </div>
 
     </div>
   </div>
 </section>
+
+<!-- Education modals (moved to <body> by js/education.js when opened) -->
+<div class="edu-modal-overlay" id="eduDegreeModal" aria-hidden="true">
+  <div class="edu-modal edu-modal-degree" role="dialog" aria-modal="true" aria-labelledby="eduDegreeTitle">
+    <div class="edu-modal-header">
+      <h3 id="eduDegreeTitle">Master of Science in Data Science</h3>
+      <button type="button" class="edu-modal-close" aria-label="Close">&times;</button>
+    </div>
+    <div class="edu-modal-body">
+      <a href="assets/images/UT-Austin-MSDS-diploma.jpg" target="_blank" rel="noopener" class="edu-doc-link" title="Open full size"><img src="assets/images/UT-Austin-MSDS-diploma.jpg" alt="Master of Science in Data Science diploma, The University of Texas at Austin" class="edu-diploma"></a>
+      <p class="edu-zoom-hint"><i class="fas fa-search-plus"></i> Tap the document to open it full size</p>
+      <p class="edu-modal-note">The University of Texas at Austin &middot; Awarded 17 August 2026</p>
+    </div>
+  </div>
+</div>
+
+<div class="edu-modal-overlay" id="eduCoursesModal" aria-hidden="true">
+  <div class="edu-modal" role="dialog" aria-modal="true" aria-labelledby="eduCoursesTitle">
+    <div class="edu-modal-header">
+      <div>
+        <h3 id="eduCoursesTitle">Course Details</h3>
+        <p class="edu-modal-sub">MS in Data Science &middot; The University of Texas at Austin &middot; 10 courses, 30 credit hours</p>
+      </div>
+      <button type="button" class="edu-modal-close" aria-label="Close">&times;</button>
+    </div>
+    <div class="edu-modal-body">
+      <div class="course-group">
+        <h4 class="course-group-title">Gateway Course</h4>
+        <div class="course-item">
+          <div class="course-head"><span class="course-name">Principles of Data Science</span></div>
+          <p>The full data science workflow, from exploratory and inferential questions to prediction, with a focus on reproducibility and version control.</p>
+          <div class="course-tags"><span>R Markdown</span><span>Git &amp; GitHub</span><span>Reproducibility</span><span>EDA</span></div>
+          <details class="course-more">
+            <summary></summary>
+            <div class="course-more-body">
+              <h5>Course description (The University of Texas at Austin)</h5>
+              <p>The “Principles of Data Science” course, designed over 12 weeks, provides a comprehensive introduction to various types of questions in data science. It explores descriptive, exploratory, inferential, predictive, and causal questions, guiding students through real-world applications and methods for addressing these problems. Key topics include data visualization, exploratory data analysis, prediction modeling, and inferential techniques, with a focus on developing statistical evidence to explain phenomena. The course also emphasizes the importance of reproducibility, version control using Git and GitHub, and structured data science workflows.</p>
+              <p>Students will learn to describe and characterize different types of data science questions, understand the analytic iteration process, and choose tools for hypothesis testing. They will also develop skills in writing reproducible documents, implementing reproducible data analysis workflows, and managing distributed collaboration. The course features case studies, such as analyzing CO2 emissions (exploratory), asthma and allergen levels (inferential), and air pollution prediction (predictive), to provide hands-on experience.</p>
+              <p>By the end of the course, students will have a solid understanding of data science procedures, tools, and ethics, allowing them to apply data science techniques effectively in various contexts. The course covers the fundamentals of coding tools, R markdown, data wrangling, and visualization principles, ensuring students are equipped to tackle practical data science problems while maintaining reproducibility and ethical standards.</p>
+              <p class="course-instructors"><strong>Instructor:</strong> Roger Peng, Professor, Statistics and Data Sciences</p>
+            </div>
+          </details>
+        </div>
+      </div>
+
+      <div class="course-group">
+        <h4 class="course-group-title">Core Courses</h4>
+        <div class="course-item">
+          <div class="course-head"><span class="course-name">Data Structures &amp; Algorithms</span></div>
+          <p>Core data structures and algorithm design in Python, from hash tables and balanced trees to graphs and dynamic programming.</p>
+          <div class="course-tags"><span>Python</span><span>Algorithms</span><span>Testing &amp; Debugging</span></div>
+          <details class="course-more">
+            <summary></summary>
+            <div class="course-more-body">
+              <h5>Course description (The University of Texas at Austin)</h5>
+              <p>In this course, students will develop their programming skills while learning the fundamentals of data structures and algorithms. Students will hone their programming skills by completing non-trivial programming assignments in Python, and they will be introduced to important programming methodologies and skills, including testing and debugging. Students will learn a variety of data structures, from the basics, such as stacks, queues, and hash tables, to more sophisticated data structures such as balanced trees and graphs. In terms of algorithms, the focus will be on the practical use and analysis of algorithms rather than on proof techniques.</p>
+              <h5>Syllabus</h5>
+              <ul class="course-syllabus"><li>Programming skills: testing, debugging, programming methodology</li><li>Stacks, queues and linked lists</li><li>Hash tables</li><li>Trees, balanced trees and binary heaps</li><li>Graphs</li><li>Algorithm analysis</li><li>Searching and sorting</li><li>Divide and conquer and greedy algorithms</li><li>Dynamic programming</li></ul>
+              <p class="course-instructors"><strong>Instructor:</strong> Calvin Lin, Professor, Computer Science</p>
+            </div>
+          </details>
+        </div>
+        <div class="course-item">
+          <div class="course-head"><span class="course-name">Machine Learning</span></div>
+          <p>The mathematical and statistical foundations of supervised and unsupervised learning, from decision trees and regression to neural networks.</p>
+          <div class="course-tags"><span>Supervised Learning</span><span>Unsupervised Learning</span><span>Neural Networks</span></div>
+          <details class="course-more">
+            <summary></summary>
+            <div class="course-more-body">
+              <h5>Course description (The University of Texas at Austin)</h5>
+              <p>This course focuses on core algorithmic and statistical concepts in machine learning.</p>
+              <p>Tools from machine learning are now ubiquitous in the sciences with applications in engineering, computer vision, and biology, among others. This class introduces the fundamental mathematical models, algorithms, and statistical tools needed to perform core tasks in machine learning. Applications of these ideas are illustrated using programming examples on various data sets.</p>
+              <p>Topics include pattern recognition, PAC learning, overfitting, decision trees, classification, linear regression, logistic regression, gradient descent, feature projection, dimensionality reduction, maximum likelihood, Bayesian methods, and neural networks.</p>
+              <h5>What you learn</h5>
+              <ul><li>Techniques for supervised learning including classification and regression</li><li>Algorithms for unsupervised learning including feature extraction</li><li>Statistical methods for interpreting models generated by learning algorithms</li></ul>
+              <h5>Syllabus</h5>
+              <ul class="course-syllabus"><li>Mistake bounded learning</li><li>Decision trees; PAC learning</li><li>Cross validation; VC dimension; perceptron</li><li>Linear regression; gradient descent</li><li>Boosting</li><li>PCA; SVD</li><li>Maximum likelihood estimation</li><li>Bayesian inference</li><li>K-means and EM</li><li>Multivariate models and graphical models</li><li>Neural networks; generative adversarial networks (GANs)</li></ul>
+              <p class="course-instructors"><strong>Instructors:</strong> Adam Klivans, Professor, Computer Science &middot; Qiang Liu, Assistant Professor, Computer Science</p>
+            </div>
+          </details>
+        </div>
+        <div class="course-item">
+          <div class="course-head"><span class="course-name">Probability &amp; Inference</span></div>
+          <p>Probability theory and simulation-based inference: distributions, confidence intervals, hypothesis testing and estimation.</p>
+          <div class="course-tags"><span>Probability</span><span>Hypothesis Testing</span><span>Estimation Theory</span></div>
+          <details class="course-more">
+            <summary></summary>
+            <div class="course-more-body">
+              <h5>Course description (The University of Texas at Austin)</h5>
+              <p>Probability and Simulation Based Inference for Data Science is a statistics-based course necessary for developing core skills in data science and for basic understanding of regression-based modeling. Students can look forward to gaining a foundational knowledge of inference through the simulation process.</p>
+              <h5>What you learn</h5>
+              <ul><li>Definition of probabilities and probability calculus</li><li>Random variables, probability functions and densities</li><li>Useful inequalities</li><li>Sampling distributions of statistics and confidence intervals for parameters</li><li>Hypothesis testing</li><li>Introduction to estimation theory (properties of estimators, maximum likelihood estimation, exponential families)</li></ul>
+              <h5>Syllabus</h5>
+              <ul class="course-syllabus"><li>Events and probability</li><li>Random variables</li><li>Moments and inequalities</li><li>Continuous random variables</li><li>Normal distribution and the central limit theorem</li><li>Sampling distributions and confidence intervals</li><li>Hypothesis testing</li><li>Introduction to estimation theory</li></ul>
+              <p class="course-instructors"><strong>Instructor:</strong> Jay Bartroff, Professor and Associate Chair, Statistics and Data Science</p>
+            </div>
+          </details>
+        </div>
+        <div class="course-item">
+          <div class="course-head"><span class="course-name">Regression &amp; Predictive Modeling</span></div>
+          <p>Linear, Bayesian, generalised and mixed-effects regression models, with a focus on model selection, goodness of fit and prediction.</p>
+          <div class="course-tags"><span>Regression</span><span>GLMs</span><span>Bayesian Methods</span><span>LASSO</span></div>
+          <details class="course-more">
+            <summary></summary>
+            <div class="course-more-body">
+              <h5>Course description (The University of Texas at Austin)</h5>
+              <p>Foundations of Regression and Predictive Modeling is designed to introduce students to the fundamental concepts behind the relationships between variables, more commonly known as regression modeling. Learners will be exposed not only to a theoretical background of the regression models, but all models will be extensively demonstrated using regression. The emphasis throughout will be on hypothesis testing, model selection, goodness of fit, and prediction.</p>
+              <h5>What you learn</h5>
+              <ul><li>The key ideas behind regression models</li><li>Applying the ideas and analysis to various types of regression model</li><li>Understanding and interpreting the output from an analysis</li><li>Key procedures such as hypothesis testing, prediction, and Bayesian methods</li></ul>
+              <h5>Syllabus</h5>
+              <ul class="course-syllabus"><li>Simple linear model, correlation, estimation, testing</li><li>Multiple linear regression, collinearity, ridge regression</li><li>Bayes linear model, conjugate models, Bayes factor</li><li>Variable selection, LASSO, principal component analysis</li><li>ANOVA models and F-tests</li><li>Moderation and interaction</li><li>Nonlinear regression, bootstrap</li><li>Poisson regression and count data</li><li>Generalized linear models, logistic regression</li><li>Nonparametric regression: kernel smoothing, splines, regression trees</li><li>Mixed effects models, EM algorithm, Gibbs sampler</li><li>Multiclass regression, multinomial logistic regression</li></ul>
+              <p class="course-instructors"><strong>Instructor:</strong> Abhra Sarkar, Associate Professor of Statistics and Data Science</p>
+            </div>
+          </details>
+        </div>
+      </div>
+
+      <div class="course-group">
+        <h4 class="course-group-title">Electives</h4>
+        <div class="course-item">
+          <div class="course-head"><span class="course-name">Data Exploration &amp; Visualization</span></div>
+          <p>Visualising and communicating with data in R, assessing data quality and provenance, plus dimension reduction and clustering.</p>
+          <div class="course-tags"><span>R</span><span>Data Visualization</span><span>Clustering</span><span>Dimension Reduction</span></div>
+          <details class="course-more">
+            <summary></summary>
+            <div class="course-more-body">
+              <h5>Course description (The University of Texas at Austin)</h5>
+              <p>In Data Exploration, Visualization, and Foundations of Unsupervised Learning, students will learn how to visualize data sets and how to reason about and communicate with data visualizations. Students will also learn how to assess data quality and provenance, how to compile analyses and visualizations into reports, and how to make the reports reproducible. A substantial component of this class will be dedicated to learning how to program in R.</p>
+              <h5>What you learn</h5>
+              <ul><li>Data visualization</li><li>R programming</li><li>Reproducibility</li><li>Data quality and relevance</li><li>Data ethics and provenance</li><li>Dimension reduction</li><li>Clustering</li></ul>
+              <h5>Syllabus</h5>
+              <ul class="course-syllabus"><li>Reproducible workflows</li><li>Aesthetic mappings and telling a story</li><li>Visualizing amounts, distributions, proportions and trends</li><li>Coordinate systems, axes and color scales</li><li>Data wrangling</li><li>Data provenance, quality and relevance</li><li>Figure design and color vision deficiency</li><li>Functions and functional programming</li><li>Working with models and visualizing uncertainty</li><li>Dimension reduction and clustering</li><li>Data ethics</li><li>Geospatial data, interactive plots and compound figures</li></ul>
+              <p class="course-instructors"><strong>Instructor:</strong> Claus O. Wilke, Professor and Chair, Integrative Biology</p>
+            </div>
+          </details>
+        </div>
+        <div class="course-item">
+          <div class="course-head"><span class="course-name">Data Science for Health Discovery and Innovation</span></div>
+          <p>Statistical methods for health data: survival analysis, longitudinal data, causal inference with propensity scores, and randomised trials.</p>
+          <div class="course-tags"><span>Survival Analysis</span><span>Causal Inference</span><span>Longitudinal Data</span></div>
+          <details class="course-more">
+            <summary></summary>
+            <div class="course-more-body">
+              <h5>Course description (The University of Texas at Austin)</h5>
+              <p>This course will introduce students to statistical methods used in health data science. Topics will include survival analysis, prediction, longitudinal data analysis, design and analysis of observational studies including propensity score analysis, and design and analysis of randomized studies including sample size and power calculations, intent-to-treat analysis, and noncompliance.</p>
+              <h5>What you learn</h5>
+              <ul><li>How to identify the appropriate statistical method to be used to test or explore a hypothesis</li><li>How to explain and assess the appropriateness of assumptions needed in order to apply a particular method</li><li>How to analyze survival data, longitudinal data, and observational and clinical trial data and interpret results</li><li>How to critically identify potential sources of bias, e.g. unmeasured confounding, unknown dependence between subjects, dependent censoring</li></ul>
+              <h5>Syllabus</h5>
+              <ul class="course-syllabus"><li>Introduction to survival analysis</li><li>Nonparametric and parametric estimation in survival</li><li>Cox regression and model diagnostics</li><li>Prediction and cross-validation</li><li>Longitudinal data visualization and analysis</li><li>Observational studies, causal inference, propensity scores</li><li>Randomized trials, power, noncompliance</li></ul>
+              <p class="course-instructors"><strong>Instructor:</strong> Layla Parast, Associate Professor, Statistics and Data Science</p>
+            </div>
+          </details>
+        </div>
+        <div class="course-item">
+          <div class="course-head"><span class="course-name">Deep Learning</span></div>
+          <p>Designing, training and debugging deep networks in PyTorch, building a vision system and racing agent for the SuperTuxKart simulator from scratch.</p>
+          <div class="course-tags"><span>PyTorch</span><span>Computer Vision</span><span>Reinforcement Learning</span></div>
+          <details class="course-more">
+            <summary></summary>
+            <div class="course-more-body">
+              <h5>Course description (The University of Texas at Austin)</h5>
+              <p>This class covers advanced topics in deep learning, ranging from optimization to computer vision, computer graphics and unsupervised feature learning, and touches on deep language models, as well as deep learning for games.</p>
+              <p>Part 1 covers the basic building blocks and intuitions behind designing, training, tuning, and monitoring of deep networks. The class covers both the theory of deep learning, as well as hands-on implementation sessions in PyTorch. In the homework assignments, we will develop a vision system for a racing simulator, SuperTuxKart, from scratch.</p>
+              <p>Part 2 covers a series of application areas of deep networks in: computer vision, sequence modeling in natural language processing, deep reinforcement learning, generative modeling, and adversarial learning. In the homework assignments, we develop a vision system and racing agent for a racing simulator, SuperTuxKart, from scratch.</p>
+              <h5>What you learn</h5>
+              <ul><li>The inner workings of deep networks and computer vision models</li><li>How to design, train and debug deep networks in PyTorch</li><li>How to design and understand sequence models</li><li>How to use deep networks to control a simple sensory motor agent</li></ul>
+              <h5>Syllabus</h5>
+              <ul class="course-syllabus"><li>Deep networks</li><li>Convolutional networks</li><li>Making it work: training and tuning</li><li>Computer vision</li><li>Sequence modeling</li><li>Reinforcement learning</li><li>Special topics</li></ul>
+              <p class="course-instructors"><strong>Instructor:</strong> Philipp Krähenbühl, Assistant Professor, Computer Science</p>
+            </div>
+          </details>
+        </div>
+        <div class="course-item">
+          <div class="course-head"><span class="course-name">Advances in Deep Learning</span></div>
+          <p>How state-of-the-art models work, including diffusion and large language and vision models, by re-implementing smaller versions of them.</p>
+          <div class="course-tags"><span>Diffusion Models</span><span>LLMs</span><span>Fine-tuning</span></div>
+          <details class="course-more">
+            <summary></summary>
+            <div class="course-more-body">
+              <h5>Course description (The University of Texas at Austin)</h5>
+              <p>This course provides an in-depth exploration of the technologies behind some of the most advanced deep learning models, including diffusion models and cutting-edge models in language and computer vision. Through hands-on assignments, students will re-implement smaller versions of these models, allowing them to gain practical experience and a deep understanding of how these AI technologies function.</p>
+              <p>The course is designed to address the fact that only a small group of individuals, with significant resources, will ever train large frontier models. However, most professionals will interact with advanced AI models, either directly or indirectly. This class is valuable because it equips students with the knowledge needed to understand how these AI models work, their limitations, and how to form an accurate mental model of their capabilities.</p>
+              <p>Advances in Deep Learning offers a balance between theory and application, ensuring that students leave with a robust understanding of the core technologies driving modern AI and practical experience in working with these models.</p>
+              <h5>What you learn</h5>
+              <ul><li>The inner workings of the most advanced deep learning models</li><li>Training and fine-tuning some of these models, with practical, hands-on experience</li></ul>
+              <p class="course-instructors"><strong>Instructor:</strong> Philipp Krähenbühl, Assistant Professor, Computer Science</p>
+            </div>
+          </details>
+        </div>
+        <div class="course-item">
+          <div class="course-head"><span class="course-name">Optimization</span></div>
+          <p>Linear programming and convex optimisation: duality, gradient and Newton methods, and stochastic gradient descent.</p>
+          <div class="course-tags"><span>Convex Optimization</span><span>Linear Programming</span><span>SGD</span></div>
+          <details class="course-more">
+            <summary></summary>
+            <div class="course-more-body">
+              <h5>Course description (The University of Texas at Austin)</h5>
+              <p>This class covers linear programming and convex optimization. These are fundamental conceptual and algorithmic building blocks for applications across science and engineering. Indeed any time a problem can be cast as one of maximizing / minimizing an objective subject to constraints, the next step is to use a method from linear or convex optimization.</p>
+              <p>Covered topics include formulation and geometry of LPs, duality and min-max, primal and dual algorithms for solving LPs, second-order cone programming (SOCP) and semidefinite programming (SDP), unconstrained convex optimization and its algorithms: gradient descent and the Newton method, constrained convex optimization, duality, variants of gradient descent (stochastic, subgradient etc.) and their rates of convergence, momentum methods.</p>
+              <h5>Syllabus</h5>
+              <ul class="course-syllabus"><li>Convex sets, convex functions, convex programs</li><li>Linear programs, geometry and duality</li><li>Weak and strong duality, complementary slackness</li><li>Robust LP, zero-sum games, max-flow min-cut</li><li>Semidefinite programming</li><li>KKT conditions and sensitivity</li><li>SVMs, the kernel trick and convex conjugates</li><li>Gradient descent: line search, convergence, strong convexity</li><li>Frank-Wolfe, coordinate descent, subgradients</li><li>Proximal gradient descent and Newton&#x27;s method</li><li>Quasi-Newton and barrier methods</li><li>Accelerated, stochastic and mini-batch gradient descent</li></ul>
+              <p class="course-instructors"><strong>Instructors:</strong> Sujay Sanghavi, Associate Professor, Electrical and Computer Engineering &middot; Constantine Caramanis, Professor, Electrical &amp; Computer Engineering</p>
+            </div>
+          </details>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<div class="edu-modal-overlay" id="eduDegreeModalIMSc" aria-hidden="true">
+  <div class="edu-modal edu-modal-document" role="dialog" aria-modal="true" aria-labelledby="eduDegreeModalIMScTitle">
+    <div class="edu-modal-header">
+      <h3 id="eduDegreeModalIMScTitle">Integrated MSc in Computer Engineering</h3>
+      <button type="button" class="edu-modal-close" aria-label="Close">&times;</button>
+    </div>
+    <div class="edu-modal-body">
+      <a href="assets/images/DUTh-Integrated-MSc-certificate.jpg" target="_blank" rel="noopener" class="edu-doc-link" title="Open full size"><img src="assets/images/DUTh-Integrated-MSc-certificate.jpg" alt="Integrated Master&rsquo;s degree certificate, Democritus University of Thrace" class="edu-document"></a>
+      <p class="edu-zoom-hint"><i class="fas fa-search-plus"></i> Tap the document to open it full size</p>
+      <p class="edu-modal-note">Democritus University of Thrace &middot; Integrated Master&rsquo;s (300 ECTS, EQF level 7) &middot; Issued 13 April 2023</p>
+    </div>
+  </div>
+</div>
+
+<div class="edu-modal-overlay" id="eduDegreeModalBSc" aria-hidden="true">
+  <div class="edu-modal edu-modal-document" role="dialog" aria-modal="true" aria-labelledby="eduDegreeModalBScTitle">
+    <div class="edu-modal-header">
+      <h3 id="eduDegreeModalBScTitle">BSc in Electrical and Computer Engineering</h3>
+      <button type="button" class="edu-modal-close" aria-label="Close">&times;</button>
+    </div>
+    <div class="edu-modal-body">
+      <a href="assets/images/DUTh-ECE-diploma.jpg" target="_blank" rel="noopener" class="edu-doc-link" title="Open full size"><img src="assets/images/DUTh-ECE-diploma.jpg" alt="Diploma of the Department of Electrical and Computer Engineering, Democritus University of Thrace" class="edu-document"></a>
+      <p class="edu-zoom-hint"><i class="fas fa-search-plus"></i> Tap the document to open it full size</p>
+      <p class="edu-modal-note">Democritus University of Thrace &middot; Department of Electrical and Computer Engineering &middot; Issued 13 April 2023</p>
+    </div>
+  </div>
+</div>
+
+<div class="edu-modal-overlay" id="eduCoursesModalIMSc" aria-hidden="true">
+  <div class="edu-modal" role="dialog" aria-modal="true" aria-labelledby="eduCoursesModalIMScTitle">
+    <div class="edu-modal-header">
+      <div>
+        <h3 id="eduCoursesModalIMScTitle">Course Details</h3>
+        <p class="edu-modal-sub">Integrated MSc in Computer Engineering &middot; Democritus University of Thrace &middot; Semesters 7&ndash;10</p>
+      </div>
+      <button type="button" class="edu-modal-close" aria-label="Close">&times;</button>
+    </div>
+    <div class="edu-modal-body">
+      <div class="semester-grid">
+        <div class="semester-card">
+          <h5>7th Semester</h5>
+          <ul><li>Computer Networks I</li><li>Microprocessors and Applications</li><li>Microelectronics Technology and Devices</li><li>Integrated Circuits</li><li>Modern Automatic Control</li><li>Databases</li></ul>
+        </div>
+        <div class="semester-card">
+          <h5>8th Semester</h5>
+          <ul><li>Computational Intelligence</li><li>VLSI Systems</li><li>Digital Signal Processing</li><li>Electronic Measurements</li><li>Cryptography</li><li>Computer Architecture</li></ul>
+        </div>
+        <div class="semester-card">
+          <h5>9th Semester</h5>
+          <ul><li>Embedded Systems Design</li><li>Quantum Computers</li><li>Robotics</li><li>Pattern Recognition</li><li>Computer Systems Security</li><li>Project Management</li></ul>
+        </div>
+        <div class="semester-card">
+          <h5>10th Semester</h5>
+          <ul><li>Diploma Thesis: &ldquo;Optimization Models in Dynamic Programming: Software Development and Applications&rdquo; <span class="thesis-grade">Grade: 10/10</span></li></ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="edu-modal-overlay" id="eduCoursesModalBSc" aria-hidden="true">
+  <div class="edu-modal" role="dialog" aria-modal="true" aria-labelledby="eduCoursesModalBScTitle">
+    <div class="edu-modal-header">
+      <div>
+        <h3 id="eduCoursesModalBScTitle">Course Details</h3>
+        <p class="edu-modal-sub">BSc in Electrical and Computer Engineering &middot; Democritus University of Thrace &middot; Semesters 1&ndash;6</p>
+      </div>
+      <button type="button" class="edu-modal-close" aria-label="Close">&times;</button>
+    </div>
+    <div class="edu-modal-body">
+      <div class="semester-grid">
+        <div class="semester-card">
+          <h5>1st Semester</h5>
+          <ul><li>Calculus of One Variable – Linear Algebra</li><li>Technical Drawing</li><li>Structured Programming</li><li>Physics</li><li>Electric Measurements</li><li>Technical Legislation and Regulations for Studies</li></ul>
+        </div>
+        <div class="semester-card">
+          <h5>2nd Semester</h5>
+          <ul><li>Differential Equations and Transformations</li><li>Object Oriented Programming</li><li>Electric Circuits I</li><li>Materials Science</li><li>Calculus of Several Variables</li><li>Technical Mechanics</li></ul>
+        </div>
+        <div class="semester-card">
+          <h5>3rd Semester</h5>
+          <ul><li>Applied Numerical Analysis</li><li>Electric Circuits II</li><li>Electromagnetic Fields I</li><li>Design of Electronic Circuits</li><li>Algorithms and Data Structures</li><li>Operations Research</li></ul>
+        </div>
+        <div class="semester-card">
+          <h5>4th Semester</h5>
+          <ul><li>Microelectronics</li><li>Digital System Design</li><li>Electromagnetic Fields II</li><li>Signals and Systems</li><li>Theory of Probability and Statistics</li><li>Human Computer Interaction (HCI)</li></ul>
+        </div>
+        <div class="semester-card">
+          <h5>5th Semester</h5>
+          <ul><li>Fundamentals of Electrical Machines</li><li>Analog Electronic Circuits</li><li>Structure and Operation of Power Systems</li><li>Organization of Computer Systems</li><li>Principles of Telecommunication Links</li><li>Organization and Business Administration</li></ul>
+        </div>
+        <div class="semester-card">
+          <h5>6th Semester</h5>
+          <ul><li>Networks</li><li>Principles of Telecommunication Systems</li><li>Fundamentals of Power Electronics</li><li>Automatic Control Systems</li><li>Consumer Electrical Networks</li><li>Software Engineering</li></ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

@@ -159,15 +159,76 @@
   box-shadow: 0 5px 15px var(--shadow-color);
 }
 
-/* Form Validation */
-.form-group input:invalid:not(:placeholder-shown),
-.form-group textarea:invalid:not(:placeholder-shown) {
+/* Form Validation (only after the visitor has touched a field) */
+.form-group input.touched:invalid,
+.form-group textarea.touched:invalid {
   border-color: #e74c3c;
 }
 
-.form-group input:valid:not(:placeholder-shown),
-.form-group textarea:valid:not(:placeholder-shown) {
+.form-group input.touched:valid,
+.form-group textarea.touched:valid {
   border-color: var(--success-color);
+}
+
+.form-error {
+  display: none;
+  margin-top: 0.35rem;
+  font-size: 0.8rem;
+  color: #e74c3c;
+}
+
+.form-group input.touched:invalid ~ .form-error,
+.form-group textarea.touched:invalid ~ .form-error {
+  display: block;
+}
+
+/* Hidden anti-spam field */
+.form-honeypot {
+  position: absolute !important;
+  left: -9999px !important;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+}
+
+.btn-submit:disabled {
+  opacity: 0.7;
+  cursor: wait;
+  transform: none;
+  box-shadow: none;
+}
+
+/* Status message under the button */
+.form-status {
+  margin-top: 1rem;
+  font-size: 0.92rem;
+  line-height: 1.5;
+}
+
+.form-status:empty {
+  display: none;
+}
+
+.form-status.success,
+.form-status.error {
+  padding: 0.75rem 1rem;
+  border-radius: var(--border-radius-md);
+}
+
+.form-status.success {
+  background-color: rgba(46, 204, 113, 0.1);
+  color: #1e8449;
+}
+
+.form-status.error {
+  background-color: rgba(231, 76, 60, 0.08);
+  color: #c0392b;
+}
+
+.form-status a {
+  color: inherit;
+  font-weight: 600;
+  text-decoration: underline;
 }
 
 /* Social Links in Contact Section */

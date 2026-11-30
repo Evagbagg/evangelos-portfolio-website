@@ -124,3 +124,11 @@
   margin-left: 0.25em;
 }
 /* Responsive styles in responsive.css */
+/* "Last updated" line under the copyright */
+.footer-bottom p.last-updated {
+  margin-top: 0.35rem;
+  font-size: 0.75rem;
+  letter-spacing: 0.04em;
+  color: var(--text-color-light);
+  opacity: 0.75;
+}

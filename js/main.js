@@ -174,38 +174,68 @@ document.addEventListener('DOMContentLoaded', () => {
 
     // Contact Form
     if (contactForm) {
-        contactForm.addEventListener('submit', (e) => {
-            e.preventDefault();
-            const oldMsg = contactForm.parentNode.querySelector('.form-success');
-            if (oldMsg) oldMsg.remove();
-            const submitBtn = contactForm.querySelector('button[type="submit"]');
-            if (submitBtn) submitBtn.disabled = true;
-            const formData = new FormData(contactForm);
+        const submitBtn = contactForm.querySelector('button[type="submit"]');
+        const btnLabel = submitBtn ? submitBtn.querySelector('.btn-label') : null;
+        const statusEl = contactForm.querySelector('.form-status');
+        const fields = contactForm.querySelectorAll('input[required], textarea[required]');
 
-            fetch(contactForm.action, {
-                method: 'POST',
-                body: formData,
-                headers: { 'Accept': 'application/json' }
-            })
-            .then(response => {
-                if (response.ok) {
-                    contactForm.reset();
-                    const successMsg = document.createElement('div');
-                    successMsg.classList.add('form-success');
-                    successMsg.textContent = 'Thank you for your message! I will get back to you soon.';
-                    contactForm.parentNode.insertBefore(successMsg, contactForm.nextSibling);
-                    setTimeout(() => successMsg.remove(), 5000);
-                } else {
-                    throw new Error('Form submission failed');
-                }
-            })
-            .catch(error => {
-                console.error('Error:', error);
-                alert('Oops! There was a problem submitting your form. Please try again later.');
-            })
-            .finally(() => {
-                if (submitBtn) submitBtn.disabled = false;
+        const showStatus = (type, html) => {
+            if (!statusEl) return;
+            statusEl.className = 'form-status ' + type;
+            statusEl.innerHTML = html;
+        };
+
+        // Only show field errors after the visitor has interacted with a field
+        fields.forEach(field => {
+            field.addEventListener('blur', () => field.classList.add('touched'));
+            field.addEventListener('input', () => {
+                if (field.classList.contains('touched')) field.checkValidity();
             });
+        });
+
+        contactForm.addEventListener('submit', async (e) => {
+            e.preventDefault();
+            fields.forEach(field => field.classList.add('touched'));
+
+            if (!contactForm.checkValidity()) {
+                const firstInvalid = contactForm.querySelector(':invalid');
+                if (firstInvalid) firstInvalid.focus();
+                showStatus('error', 'Please fill in all fields correctly.');
+                return;
+            }
+
+            // Spam bots fill the hidden honeypot field; silently ignore them
+            const honey = contactForm.querySelector('[name="_honey"]');
+            if (honey && honey.value) return;
+
+            const formData = new FormData(contactForm);
+            const subject = formData.get('subject');
+            if (subject) formData.set('_subject', 'Website contact: ' + subject);
+
+            if (submitBtn) submitBtn.disabled = true;
+            if (btnLabel) btnLabel.textContent = 'Sending...';
+            showStatus('', '');
+
+            try {
+                const response = await fetch(contactForm.action, {
+                    method: 'POST',
+                    body: formData,
+                    headers: { 'Accept': 'application/json' }
+                });
+                const data = await response.json().catch(() => ({}));
+                const ok = response.ok && data.success !== false && data.success !== 'false';
+                if (!ok) throw new Error(data.message || 'Form submission failed');
+
+                contactForm.reset();
+                fields.forEach(field => field.classList.remove('touched'));
+                showStatus('success', '<i class="fas fa-check-circle"></i> Thank you for your message! I will get back to you soon.');
+            } catch (error) {
+                console.error('Contact form error:', error);
+                showStatus('error', 'Sorry, your message could not be sent. Please email me directly at <a href="mailto:evangelosbangoudis@gmail.com">evangelosbangoudis@gmail.com</a>.');
+            } finally {
+                if (submitBtn) submitBtn.disabled = false;
+                if (btnLabel) btnLabel.textContent = 'Send Message';
+            }
         });
     }
 
